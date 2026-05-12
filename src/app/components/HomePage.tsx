@@ -20,7 +20,7 @@ const HomePage = () => {
           <a href="https://leetcode.com/u/Varun694/" target="_blank" rel="noopener noreferrer" className="hover:text-orange-600 transition-colors text-orange-500 dark:text-white"><SiLeetcode /></a>
          </div>
          <div className='flex flex-row items-center  gap-4'>
-          <a href='/VarunResume.pdf' className='px-3 py-1 bg-blue-600 text-black dark:text-white text-[14px] sm:text-[16px] font-semibold rounded-[5px] hover:bg-blue-700 hover:rounded-none transform transition hover:cursor-pointer hover:scale-105'>My Resume</a>
+          <a href='/VarunKumarResume.pdf' className='px-3 py-1 bg-blue-600 text-black dark:text-white text-[14px] sm:text-[16px] font-semibold rounded-[5px] hover:bg-blue-700 hover:rounded-none transform transition hover:cursor-pointer hover:scale-105'>My Resume</a>
           <button onClick={()=>{document.getElementById('projects')?.scrollIntoView({behavior:'smooth'})}} className='px-3 py-1 bg-[#c74eec] text-black dark:text-white text-[14px] sm:text-[16px] font-semibold rounded-[5px] hover:bg-[#a10acf] hover:rounded-none transform transition hover:cursor-pointer hover:scale-105'>View Projects</button>
          </div>
        </div>
